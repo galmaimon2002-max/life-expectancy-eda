@@ -30,7 +30,6 @@ The goal of this project is to conduct an exploratory data analysis (EDA) of the
 * **Programming Language:** Python 3
 * **Development Environment:** Google Colab (Jupyter Notebook)
 * **Libraries Used:**
-  * `kagglehub` & `os` — Programmatic downloading of the dataset directly from Kaggle and file path management.
   * `pandas` — Data loading, cleaning, handling missing values and outliers, grouped aggregations, and correlation matrices.
   * `numpy` — Numerical operations (`np.nan` handling) and statistical metrics (mean, standard deviation, median, percentiles, and IQR).
   * `matplotlib` (`matplotlib.pyplot`) — Customizing visualizations, figure layouts, subplots, reference lines, labels, and titles.
