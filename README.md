@@ -77,17 +77,23 @@ The goal of this project is to conduct an exploratory data analysis (EDA) of the
 <img width="756" height="535" alt="image" src="https://github.com/user-attachments/assets/444ffb2d-da49-44f9-ba34-d4e6d21bd7df" />
 
 ## How to Run
-1. **Open the Notebook in Google Colab:**
-   * Click here to open directly: [Open `life_expectancy_eda.ipynb` in Google Colab](https://colab.research.google.com/github/galmaimon2002-max/life-expectancy-eda/blob/main/life_expectancy_eda.ipynb)
-   * Alternatively, open [Google Colab](https://colab.research.google.com/), go to **File → Open notebook → GitHub**, enter `https://github.com/galmaimon2002-max/life-expectancy-eda`, and select `life_expectancy_eda.ipynb`.
-2. **Load the Dataset:**
-   * **Automatic (Default):** No manual upload is required. The first code cell automatically downloads the dataset from Kaggle (`kumarajarshi/life-expectancy-who`) using `kagglehub` and loads `Life Expectancy Data.csv`.
-   * **Offline Backup:** A copy of the dataset (`Life_Expectancy_Data.csv`) is also included in this repository if you prefer to load it locally.
-3. **Required Libraries:**
-   * **In Google Colab:** All required libraries (`kagglehub`, `os`, `pandas`, `numpy`, `matplotlib`, `seaborn`) are pre-installed. If `kagglehub` is missing, run `!pip install kagglehub` in a code cell.
-   * **Running Locally (Optional):** Install the required libraries using `pip install kagglehub pandas numpy matplotlib seaborn`.
-4. **Run the Analysis:**
-   * In Google Colab, click **Runtime → Run all** from the top menu to execute all cells in order and reproduce the full analysis and charts.
+
+### Option 1: Run in Google Colab (Recommended)
+1. **Open the Notebook:**
+   - Click here to launch directly: [Open `life_expectancy_eda.ipynb` in Google Colab](https://colab.research.google.com/github/galmaimon2002-max/life-expectancy-eda/blob/main/life_expectancy_eda.ipynb)
+   - Alternatively, open [Google Colab](https://colab.research.google.com/), go to **File → Open notebook → GitHub**, paste `https://github.com/galmaimon2002-max/life-expectancy-eda`, and select `life_expectancy_eda.ipynb`.
+2. **Run the Full Analysis:**
+   - In the top menu, click **Runtime → Run all** to execute all cells in order and reproduce the full analysis, tables, and charts.
+   - *Note:* When running a notebook loaded from GitHub for the first time, Google Colab displays a standard security prompt (*"Warning: This notebook was not authored by Google"*). Click **Run anyway** to proceed.
+3. **Dataset & Libraries:**
+   - **Automatic Data Loading:** No manual file upload is needed. The first code cell loads `Life_Expectancy_Data.csv` directly from this GitHub repository via its raw URL.
+   - **Pre-installed Libraries:** All required libraries (`pandas`, `numpy`, `matplotlib`, `seaborn`) are pre-installed in Google Colab.
+
+### Option 2: Run Locally (Optional)
+1. Clone or download this repository (both `life_expectancy_eda.ipynb` and `Life_Expectancy_Data.csv` are included).
+2. Install the required libraries if needed:
+   ```bash
+   pip install pandas numpy matplotlib seaborn
 
 ## Limitations
 * **Severe Data-Quality Anomalies (`BMI`):** Nearly half of the dataset (`1,422` out of `2,938` rows) contained biologically implausible `BMI` values (`< 10` or `> 50`). Replacing these values with `NaN` leaves only `n = 29` valid `BMI` observations for `Developed` countries (`2.0%` of the cleaned subset), resulting in an unrepresentative sample with limited statistical power for that group.
